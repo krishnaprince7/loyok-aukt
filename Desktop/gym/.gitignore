@@ -4,13 +4,24 @@
 node_modules/
 .DS_Store
 *.log
-AppData/
+
+# System and user folders
+*.log
+*.tmp
+*.json
 
 # Expo
 .expo/
 dist/
 web-build/
 expo-env.d.ts
+
+# Prevent system paths from being tracked
+AppData/
+*.log
+*.json
+*.bak
+
 
 
 # Native
